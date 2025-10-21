@@ -1,4 +1,5 @@
 from flask import Flask, request, jsonify
+from flask_cors import CORS
 from dotenv import load_dotenv
 from langchain_community.document_loaders import WebBaseLoader
 from langchain_google_genai import ChatGoogleGenerativeAI
@@ -8,6 +9,7 @@ load_dotenv()
 api_key = os.environ.get("GOOGLE_API_KEY")
 
 app = Flask(__name__)
+CORS(app)  # Enable CORS for all origins
 
 llm = ChatGoogleGenerativeAI(
     model="gemini-2.5-flash",

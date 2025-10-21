@@ -1,6 +1,7 @@
 flask
 python-dotenv
-langchain
-langchain_google_genai
+flask-cors
 langchain_community
+langchain_google_genai
 beautifulsoup4
+requests
